@@ -1,0 +1,54 @@
+﻿# 造图器：物件搜索标签（中文关键词，便于中文搜索）
+vent pipe, pipe, roof vent, exhaust, duct	通气管,管,屋顶风口,排气,风道
+ac, aircon, air con, hvac, cooler, unit, condenser	空调,冷气,暖通,冷却器,机组,冷凝器
+skylight, glass window, roof glass, window, glass	天窗,玻璃窗,屋顶玻璃,窗,玻璃
+hut, shack, concrete room, stairhut, shed, booth, house, room	小屋,棚屋,水泥间,楼梯间,棚,亭,房,房间
+antenna, tv antenna, tv, aerial, pole	天线,电视天线,电视,杆
+satellite, tv dish, radar, antenna, dish	卫星,锅盖天线,雷达,天线,碟
+coop, birdhouse, bird house, chicken coop, pigeon house, cage	鸽舍,鸟屋,鸟笼,鸡舍,鸽笼,笼子
+box, wooden crate, wood box, cover, cargo	箱子,木箱,木条箱,掩体,货物
+flower box, plant box, pot, garden box, plants	花箱,种植箱,花盆,花槽,植物
+water tank, tank, tower, wooden tower	水箱,水塔,塔,木塔
+table, office desk, wooden desk, furniture	桌子,办公桌,木桌,家具
+vehicle, auto, sedan, parked car, automobile	车辆,汽车,轿车,停车,机动车
+bench, seat, sit, chair, park seat, wooden bench	长椅,座椅,坐,椅子,公园椅,木长椅
+water, pool, lake, puddle, duck pond	水,水池,湖,水洼,鸭池
+babushka, grandma, granny, grandmother, lady, woman, npc lady, bread, bread lady, feeder, park bench, bench, seat, event	老太,奶奶,婆婆,老妇,女士,女人,女NPC,面包,抛面包阿姨,喂鸽人,公园长椅,长椅,座位,活动
+chimney, edge chimney, brick chimney, stack	烟囱,边烟囱,砖烟囱,烟道
+bench, seat, sit, chair, station bench, wooden bench	长椅,座椅,坐,椅子,车站长椅,木长椅
+lamp, streetlight, street light, lamppost, light post, lantern	灯,路灯,街灯,灯柱,灯杆,灯笼
+clock, station clock, time, watch	钟,车站钟,时间,表
+board, timetable, train board, sign, departures, schedule	牌,时刻表,列车牌,标牌,出发,班次
+disco, mirror ball, party, dance, music, event, ball	迪斯科,镜面球,派对,跳舞,音乐,活动,球
+post, pole, cable post, utility pole, wire pole	柱,杆,线杆,电线杆,缆杆
+pitched roof, gable, slanted roof, roof slope	斜屋顶,山墙,斜屋面,屋面坡
+chimney, brick chimney, outside chimney, stack	烟囱,砖烟囱,外烟囱,烟道
+chimney, chimneys, stacks, brick chimney	烟囱,烟筒,烟道,砖烟囱
+blank wall, brick wall, edge wall, dividing wall	实墙,砖墙,边墙,隔墙
+tower, round tower, turret, brick tower, stairwell	塔,圆塔,角楼,砖塔,楼梯间
+gutter, rain pipe, drainpipe, drain, spout	檐沟,雨水管,排水管,落水口
+hatch, trapdoor, roof door, access hatch, lid	舱口,活板门,屋顶门,检修口,盖
+ladder, fire escape, escape ladder, climb	梯子,逃生梯,爬梯,攀爬
+mast, radio mast, radio tower, tall antenna, lattice	桅杆,天线杆,铁塔,高天线,桁架
+jerry can, gas can, petrol, gasoline, barrel, explosive, red can	油桶,汽油桶,汽油,燃油,桶,爆炸物,红罐
+branch, limb, bough, tree limb, wood	树枝,枝,大枝,树枝干,木
+vent, steam vent, nyc vent, duct, exhaust, steam	排气口,蒸汽口,排气管,风道,蒸汽
+phone, payphone, telephone, phone booth, booth, call box	电话,公用电话,电话亭,亭子,话亭
+transformer, electrical box, power box, generator, junction box, electric	变压器,电箱,配电箱,发电机,接线箱,电气
+hydrant, water hydrant, street hydrant, plug	消防栓,消火栓,街边消防栓,栓
+vending, soda machine, drink machine, drinks, snacks, cola	售货机,汽水机,饮料机,饮料,零食,可乐
+newspaper, news box, newsstand, paper box, daily coop, dispenser	报纸,报箱,报摊,报摊机,取报机
+fan, extractor, roof fan, turbine, vent fan, blower	风扇,抽风机,屋顶风机,涡轮,排风扇
+gondola, scaffold, window washer, cradle, platform, lift	吊篮,脚手架,擦窗机,吊台,平台,升降
+soft cube, foam cube, jelly, bouncy, cushion, squishy	软块,海绵块,果冻,弹力,坐垫,软糊
+soft ball, foam ball, bouncy ball, beach ball, sphere, squishy	软球,海绵球,弹力球,沙滩球,球体,软弹
+trunk, log, stump, tree trunk, wood	树干,圆木,树桩,原木,木
+slab, concrete ceiling, roof slab, floor slab, concrete	板,混凝土顶,屋面板,楼板,混凝土
+concrete wall, hut wall, bunker wall, partition	混凝土墙,小屋墙,掩体墙,隔墙
+destructible wall, partition, divider, barrier, block	可拆墙,隔断,分隔,屏障,块
+floor, slab, platform, elevated floor, deck, roof slab	地板,板,平台,高架地板,甲板,屋面板
+glass, pane, frame, destructible window	玻璃,窗格,窗框,可拆窗
+house, structure, room, box building, shelter	房屋,建筑,房间,盒楼,棚屋
+treehouse, tree house, fort, hut, shack	树屋,树上屋,堡垒,小屋,棚
+tree, big tree, canopy, trunk, giant tree	树,大树,树冠,树干,巨树
+power pylon, electricity tower, transmission tower, high voltage, tower	电塔,高压电塔,输电塔,高压,塔

@@ -1,0 +1,267 @@
+﻿# 造图器：武器与规则参数说明（悬停提示）
+Holes open onto real rooms	破洞通向真实房间
+A decoy looks like an agent with his gun out	诱饵形似持枪特工
+Height a decoy leaves the wing from	诱饵离翅高度
+Decoys from one pickup	单次拾取诱饵数
+Decoys at the start of a life (pickups off)	开局诱饵数(关拾取)
+Most decoys carried	诱饵上限
+Most decoys up per pigeon	单鸽诱饵上限
+Time until a decoy pops up	诱饵弹出耗时
+Height a mine leaves the wing from	地雷离翅高度
+Mines from one pickup	单次拾取雷数
+Mines at the start of a life (pickups off)	开局地雷数(关拾取)
+Most mines carried	地雷上限
+Time between two mines	布雷间隔
+Splashed crumbs that land again (mine)	溅落碎屑再落地(雷)
+A mine splashes the crumbs near it	地雷溅散周围碎屑
+Sets off explosives within	引爆他物范围
+How far a mine throws you	地雷击飞距离
+Mine knocks out cold within	地雷击晕范围
+Mine blast radius	爆炸半径
+Your own mines spare you	己方地雷不伤己
+Click to blast	点击引爆
+How near the plate a foot sets it off	踩板触发距离
+Lift as it is set down	放下时抬升
+How far in front it is set down	放置前伸距离
+Lift a shot-away weapon gets	击飞武器抬升
+Speed a shot-away weapon flies off	击飞武器飞离速度
+Weapon thickness as a target (0 = never hit)	武器受击厚度(0=不中)
+Fly anywhere, never knocked out past the roofs (testing)	自由飞行,不被击晕(测试)
+How hard a shot tips the shooter on a wire	中弹使线上射手失衡
+A kick on the wire can put others off	踢线可震落他人
+Share of a gun's kick the wire takes	枪后坐传给线的比例
+Mine cuts wires	地雷断线
+Double barrel cuts wires	双管断线
+Machine gun cuts wires	机枪断线
+Revolver cuts wires	左轮断线
+A round cuts a wire it passes this near	子弹过线此距可断
+Wire takes a shot this far off the crosshair (at 10 m)	10m处子弹偏离准星此距仍中
+Ricochet scatter	跳弹散布
+How steeply a ricochet leaves	跳弹出射角度
+Speed a ricochet keeps	跳弹保速比
+Ricochet angle (shallower hits skip off)	跳弹角(越平越易跳)
+Lean per step	每步倾斜
+Time to lean out or tuck in	侧身收身耗时
+Splashed crumbs that land again (dynamite)	溅落碎屑再落地(炸药)
+Dynamite splashes the crumbs near it	炸药溅散周围碎屑
+A grenade flings the crumbs near it	手雷抛开周围碎屑
+Flattest angle a grenade on the ground throws at	地面手雷最平抛射角
+Grenade on the ground throws up and out (height)	地面手雷上抛与抛出(高)
+Sticks from one pickup	单次拾取雷管数
+Sticks at the start of a life (pickups off)	开局雷管数(关拾取)
+Most sticks carried	雷管上限
+Grenades at the start of a life (pickups off)	开局手雷数(关拾取)
+Most grenades carried	手雷上限
+Bots with a leaf blower	机器人持吹叶机
+How far the motor scares the crowd	马达惊散人群距离
+Leaf blower push back in the air (per puff)	吹叶机空中推力(每喷)
+How long one puff blows	单次吹气时长
+Reach: how far the air carries	射程:气流送达距离
+Force: air speed at the nozzle (per second)	推力:喷嘴风速(每秒)
+Leaf blower	吹叶机
+Time to get one more firecracker ready	再备一发鞭炮耗时
+Height a firecracker leaves the wing from	鞭炮离翅高度
+Firecrackers at the start of a life (pickups off)	开局鞭炮数(关拾取)
+Most firecrackers carried	鞭炮上限
+Speed a firecracker loses on a bounce	鞭炮弹跳失速
+How lively a firecracker bounces	鞭炮弹跳活力
+How far the last crack scares the crowd	末响惊散人群距离
+How hard a crack kicks the string	响爆踢线力度
+Time between two cracks	两次响爆间隔
+Cracks in one string	单串响数
+Lift as a firecracker is thrown	鞭炮抛出抬升
+How hard a firecracker is thrown	鞭炮抛出力度
+Holding fire burns the fuse down	持火会烧短引信
+Firecracker fuse	鞭炮引信
+Bots with a double barrel	机器人持双管
+Shells in a double barrel you peck up	啄取双管弹药数
+Double barrel muzzles ahead of the feet	双管枪口前置
+Double barrel shove on the roof	双管屋顶推力
+Double barrel kick in the air	双管空中后坐
+Double barrel pattern left when crouched	蹲伏双管散布余量
+Double barrel extra spread in the air	双管空中额外散布
+Double barrel extra spread sprinting	双管冲刺额外散布
+Double barrel extra spread moving	双管移动额外散布
+Double barrel pellet damage left far away	双管弹丸远距伤害留存
+Double barrel pellets hit whole out to	双管弹丸全伤射程
+Double barrel pellet range	双管弹丸射程
+Double barrel pellet headshot	双管弹爆头倍率
+Double barrel pellet body hit	双管弹身伤倍率
+Double barrel pattern at 10 m	双管10米散布
+Pellets in a double barrel shell	双管每发弹丸数
+Time to break it open	开膛装填耗时
+Grain a double barrel shell costs	双管每发耗粮
+Pellet damage left far away	弹丸远距伤害留存
+Pellets are weakest from	弹丸最弱起点
+Crumbs one pellet costs (shell price 0)	每弹丸耗屑(药价0)
+Shells in a shotgun you peck up	啄取霰弹枪弹药
+Shells in the tube	管内容弹
+Crumbs one machine gun round costs	机枪每发耗屑
+Rounds in a machine gun you peck up	啄取机枪弹数
+Rounds in a magazine	弹匣容量
+Peck reach on a lying gun	落枪啄取距离
+Guns leaned against a wall	枪靠墙数量
+Knocked-out agents drop their picked-up guns	击晕特工掉落所拾枪支
+A taken gun comes back after (0: never)	取走枪械归还秒数(0=不还)
+Guns lying about (0: fits the map)	散落枪数(0=随图)
+Crumbs one revolver round costs	左轮每发耗屑
+Recoil hop height	后坐抬升高
+Recoil kick	后坐力
+What a bullet's push counts as	子弹推力计为
+Peck speed: time to the blow	啄速:啄击耗时
+How long one peck takes	单次啄击耗时
+Peck damage	啄伤
+Bots never fire a rocket closer than	机器人近距不射火箭
+Bots fire their bazooka	机器人用火箭筒
+Rocket leaves this far to the right	火箭右偏出膛
+Rocket leaves this far ahead	火箭前伸出膛
+Rocket leaves at height	火箭出膛高度
+Machine gun spread left when crouched	蹲伏机枪散布余量
+Shotgun pattern left when crouched	蹲伏霰弹散布余量
+Revolver spread left when crouched	蹲伏左轮散布余量
+Bazooka spread left when crouched	蹲伏火箭散布余量
+Extra bazooka spread in the air	火箭空中额外散布
+Extra bazooka spread walking	火箭行走额外散布
+Bazooka spread standing still	火箭静止散布
+Bazooka recoil kick	火箭后坐
+Backblast damage	尾焰伤害
+Backblast shove	尾焰推力
+Backblast reach behind the tube	尾焰后喷距离
+Explosives near a rocket blast go off	火箭爆炸引爆附近炸药
+Rocket blast throws a pigeon	火箭炸飞鸽子
+Rocket damage at the edge	火箭边缘伤害
+Rocket damage near the knockout zone	火箭击晕区伤害
+Rocket blast knocks out within	火箭击晕范围
+Rocket blast radius	火箭爆炸半径
+Rocket flies through its shooter for	火箭穿射手飞距
+Rocket speed lost to the air each second	火箭每秒空气减速
+Rocket top speed (per second)	火箭最高速(每秒)
+Gravity the lit rocket shrugs off	点火火箭抗重力
+Rocket motor burns for	马达燃烧时长
+Rocket motor push (per second, each second)	火箭马达推力(每秒)
+Rockets at the start of a life (pickups off)	开局火箭弹数(关拾取)
+Rockets in a bazooka you peck up	啄取火箭筒弹数
+Crumbs one rocket costs	火箭每发耗屑
+Bazooka reload	火箭装填
+Shortest gap between rockets	火箭最短间隔
+Rockets in the tube	筒内火箭数
+Crowbar hit damage	撬棍伤害
+Dynamite damage near the knockout zone	炸药击晕区伤害
+Grenade damage at the edge	手雷边缘伤害
+Grenade damage near the knockout zone	手雷击晕区伤害
+Grenade lumpiness	手雷块状度
+How fast its roll runs out	滚动衰减速度
+Grenade grip on a bounce	手雷弹跳抓地
+Slowest touch that still bounces	仍能弹跳的最慢触速
+Grenade bounce	手雷弹性
+Grenade spin from the throw	投掷自旋
+Grenade gravity	手雷重力
+Pellet headshot	弹丸爆头
+Pellet body hit	弹丸身伤
+Machine gun headshot	机枪爆头
+Machine gun body hit	机枪身伤
+Revolver headshot	左轮爆头
+Revolver body hit	左轮身伤
+Peck stun	啄晕
+Drawing a revolver scares neighbours	拔左轮惊扰邻近者
+Short reveal time	揭示时长
+Short reveals	短揭示
+Shot agents drop their disguise	中弹特工现形
+Watching yourself go down before the replay	回放前先看自己倒下
+Late joiners play at once	后加入者立即参战
+Respawn this far from every agent	复活点距人此距
+Shortest gap between window bread	抛面包最短间隔
+The old lady throws bread	老太太扔面包
+Throws arc out of the thrower	抛出弧线离心
+Crumbs of a handful land apart by	一把碎屑落点间距
+A handful leaves the wing this wide	一把散开宽度
+Bullet kick speed	子弹推力速
+Fling left at the blast's edge	爆缘抛出残力
+Blast speed varies by	爆速波动
+Extra launch angle under the blast	爆下额外抛射角
+Blast launch angle at the edge	爆缘抛射角
+Crumbs lie still below	碎屑静止速度
+Skid braking	滑行制动
+Bounces veer off by	弹跳偏转
+Crumb bounce	碎屑弹性
+Air drag on a crumb	碎屑空气阻力
+Gravity on a crumb	碎屑重力
+Extra reach for a peck on the move	移动啄击额外距离
+Beak touches down this far ahead	喙触地前伸距离
+Beak reach on a crumb	啄取碎屑距离
+Thrown crumbs last	抛出碎屑留存
+Flight time of a handful	一把飞行时长
+Time between throws	抛投间隔
+Throw range	投程
+Lone crumbs grow back in	散屑再生时长
+Lone crumbs per 10 m2	每10m²散屑数
+Lone crumbs lie about the roofs	屋顶散屑分布
+Crumbs a throw	单抛碎屑
+Crumbs in a handful	一把碎屑数
+Pigeons that come to the lure	引来鸽子数
+Lure reach	诱距
+Thrown crumbs lure pigeons in	抛屑引鸽
+Pecked crumbs go in your hot bar	啄得碎屑入键栏
+Bonus for the last agent standing	存活到最后加分
+Points for surviving a round	存活过回合得分
+Points for shooting an agent	射中特工得分
+Melee weapons keep you hidden	近战武器不露身
+Knocking out an AI pigeon reveals you	击晕AI鸽会暴露
+A shot reveals the shooter for the round	开枪者本回合现形
+An impact scares pigeons within	撞击惊鸽范围
+A shot scares pigeons within	枪声惊鸽范围
+Gun height	枪高
+Bullet speed (per second)	子弹速度(每秒)
+Longest pause between aimed steps	瞄准最长间歇
+Longest step while aiming	瞄准最长步
+Shortest step while aiming	瞄准最短步
+Bullet range	子弹射程
+Reload time per round	每发装填时间
+Reload start	装填起点
+Time between shots	射速间隔
+Rounds in the cylinder	转轮弹容量
+1v1 slow-motion speed	单挑慢放速度
+The winner of a round keeps its inventory	回合胜者保留物品
+Rebuild map	重建图
+Round ends with one agent left	仅剩一人回合结束
+Round wins needed	需胜回合数
+Win by round wins instead of points	以胜场数代替分数取胜
+Rounds in a match	每场回合数
+Scoreboard between rounds	回合间计分板
+Countdown before a round	回合前倒计时
+your bird sees this far to each side of where you look (deg; 180 = all round, looking around then changes nothing)	视野左右范围(度;180=全周,环顾无效)
+step max drop (m)	单步落差(m)
+flutter max distance (m)	扑腾最大距(m)
+flutter max drop (m)	扑腾落差(m)
+flutter base ticks	扑腾基础刻
+flutter apex (m)	扑腾顶点(m)
+edge inset (m)	内缩(m)
+shake ticks	抖动刻
+scratch ticks	抓挠刻
+min ticks between actions	动作最短间隔刻
+turn in place (deg/s)	原地转向(°/s)
+flight max distance (m)	飞行最大距(m)
+flight max drop (m)	飞行落差(m)
+flight ticks per metre	飞行每米刻
+flight apex (m)	飞行顶点(m)
+neck reaches ahead (per mille of a bob)	颈部前伸(步幅千分比)
+walking bob length, neck then body (m)	步行起伏长,颈后身(m)
+steering in the air moves the landing up to (m)	空中转向可前移落点(m)
+take-off wind-up on the spot (ticks)	原地起飞蓄力(刻)
+take-off push-off speed (per mille of cruise)	起飞蹬离速度(巡航千分比)
+landing speed after the flare (per mille of cruise)	展翼后着陆速度(巡航千分比)
+flying into a wall this fast stuns and drops the bird (mm/s)	撞墙此速即晕并坠落(毫米/秒)
+mid-air bump distance between pigeons (m, 0 = off)	鸽子空中相撞距离(m,0=关)
+mid-air bump knocks out (per mille)	空中相撞击晕(‰)
+fleeing crowd pigeon may fly off the edge (per mille)	逃散人群鸽飞离边缘(‰)
+hit flinch force (per mille)	受击退缩力(‰)
+hit while down ragdoll force (per mille)	倒地受击布娃娃力(‰)
+flying off	飞出
+in a jump	跳跃中
+swept along by water	被水冲走
+swinging on a grappling hook	荡钩索
+falling out cold	坠落昏迷
+crash bounces the pigeon back (m)	撞墙弹回距离(m)
+watch only: the mouse goes through it and it is never activated	仅观赏:鼠标穿透,永不被激活
+stays on its starting spots: looking round and pecking, never walking off or flying	守在起点:环顾啄食,不走不飞
+comes for it although the crowd leaves it alone otherwise	虽有他人不管,仍会为它而来

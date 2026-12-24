@@ -1,0 +1,729 @@
+1/1		Click where a cable starts: a pole's top, a corner, a wall, anywhere. Then click where it ends. Hold Ctrl to put an end exactly where you point. Esc puts the tool away.	点击缆绳起点:杆顶、墙角、墙面,任意处。再点终点。按住 Ctrl 把端点定在指向处。Esc 收起工具。
+1/1		Click where the cable ends: anywhere, through walls too. Right click or Esc lets go of it. Hold Ctrl to put the end exactly where you point.	点击缆绳终点:任意处,可穿墙。右键或 Esc 松手。按住 Ctrl 把端点定在指向处。
+1/1		babushka, grandma, granny, grandmother, lady, woman, npc lady, bread, bread lady, feeder, park bench, bench, seat, event	老太,奶奶,婆婆,老妇,女士,女人,女NPC,面包,抛面包阿姨,喂鸽人,公园长椅,长椅,座位,活动
+1/1		your bird sees this far to each side of where you look (deg; 180 = all round, looking around then changes nothing)	视野左右范围(度;180=全周,环顾无效)
+1/1		Your party and the quick match: the leader starts the search and everyone goes in together.	你和队伍一起快速匹配：由队长发起搜索，全队一同进入。
+1/1		stays on its starting spots: looking round and pecking, never walking off or flying	守在起点:环顾啄食,不走不飞
+1/1		Jump into an open match, or start straight away with bots on an official map.	加入一场公开对局，或直接在官方地图上与机器人开玩。
+1/1		transformer, electrical box, power box, generator, junction box, electric	变压器,电箱,配电箱,发电机,接线箱,电气
+1/1		power pylon, electricity tower, transmission tower, high voltage, tower	电塔,高压电塔,输电塔,高压,塔
+1/1		Which weapons can spawn on the map, not what players start with.	地图上会刷新的武器，与开局携带无关。
+1/1		jerry can, gas can, petrol, gasoline, barrel, explosive, red can	油桶,汽油桶,汽油,燃油,桶,爆炸物,红罐
+1/1		newspaper, news box, newsstand, paper box, daily coop, dispenser	报纸,报箱,报摊,报摊机,取报机
+1/1		watch only: the mouse goes through it and it is never activated	仅观赏:鼠标穿透,永不被激活
+1/1		lamp, streetlight, street light, lamppost, light post, lantern	灯,路灯,街灯,灯柱,灯杆,灯笼
+1/1		soft ball, foam ball, bouncy ball, beach ball, sphere, squishy	软球,海绵球,弹力球,沙滩球,球体,软弹
+1/1		hut, shack, concrete room, stairhut, shed, booth, house, room	小屋,棚屋,水泥间,楼梯间,棚,亭,房,房间
+1/1		coop, birdhouse, bird house, chicken coop, pigeon house, cage	鸽舍,鸟屋,鸟笼,鸡舍,鸽笼,笼子
+1/2		flying into a wall this fast stuns and drops the bird (mm/s)	撞墙此速即晕并坠落(毫米/秒)
+1/1		Knocked out players watch the rest of the round as a ghost.	被淘汰的玩家化作幽灵观看余下回合。
+1/1		On: click a weapon spot to tick which weapons it can spawn.	开启时：点击武器点勾选可刷新的武器。
+1/1		The round's winner starts the next round with their items.	胜者带着本回合的物品进入下一回合。
+1/1		vending, soda machine, drink machine, drinks, snacks, cola	售货机,汽水机,饮料机,饮料,零食,可乐
+1/1		Your keyboard's layout, so the keys sit where you expect.	你的键盘布局，按键会落在你熟悉的位置。
+1/1		comes for it although the crowd leaves it alone otherwise	虽有他人不管,仍会为它而来
+1/1		board, timetable, train board, sign, departures, schedule	牌,时刻表,列车牌,标牌,出发,班次
+1/1		The number the map is built from. Same number, same map.	生成地图所用的数字，同数即同图。
+1/1		Fly anywhere, never knocked out past the roofs (testing)	自由飞行,不被击晕(测试)
+1/1		phone, payphone, telephone, phone booth, booth, call box	电话,公用电话,电话亭,亭子,话亭
+1/1		gondola, scaffold, window washer, cradle, platform, lift	吊篮,脚手架,擦窗机,吊台,平台,升降
+1/1		The name other players see. Empty uses your Steam name.	别人看到的名字，留空用 Steam 昵称。
+1/1		Falling through a hole in the roof knocks a pigeon out.	从屋顶破洞掉落即被淘汰。
+1/1		slab, concrete ceiling, roof slab, floor slab, concrete	板,混凝土顶,屋面板,楼板,混凝土
+1/1		Wire takes a shot this far off the crosshair (at 10 m)	10m处子弹偏离准星此距仍中
+1/1		floor, slab, platform, elevated floor, deck, roof slab	地板,板,平台,高架地板,甲板,屋面板
+1/1		Volume of pigeons, shots and everything in the match.	对局中鸽子、枪声及一切的音量。
+1/2		fleeing crowd pigeon may fly off the edge (per mille)	逃散人群鸽飞离边缘(‰)
+1/1		soft cube, foam cube, jelly, bouncy, cushion, squishy	软块,海绵块,果冻,弹力,坐垫,软糊
+1/1		destructible wall, partition, divider, barrier, block	可拆墙,隔断,分隔,屏障,块
+1/1		Size of the picture cards in the Map Maker's drawer.	造图器抽屉中图片卡片的大小。
+1/1		Saves the last moments of play as a clip on its key.	按快捷键将最近一段游戏存为片段。
+1/1		bench, seat, sit, chair, station bench, wooden bench	长椅,座椅,坐,椅子,车站长椅,木长椅
+1/1		disco, mirror ball, party, dance, music, event, ball	迪斯科,镜面球,派对,跳舞,音乐,活动,球
+1/1		mast, radio mast, radio tower, tall antenna, lattice	桅杆,天线杆,铁塔,高天线,桁架
+1/1		Drag to walk round your pigeon, wheel to come closer	拖动环绕鸽子,滚轮拉近
+1/1		How fine the bounced light is. Higher costs frames.	反射光的精细度，越高越耗帧。
+1/1		Silences the game while another window is in front.	当其他窗口在前台时静音游戏。
+1/1		How strong the map's effects are. 0 turns them off.	地图特效的强度，0 为关闭。
+1/2		landing speed after the flare (per mille of cruise)	展翼后着陆速度(巡航千分比)
+1/1		fan, extractor, roof fan, turbine, vent fan, blower	风扇,抽风机,屋顶风机,涡轮,排风扇
+1/1		Can't reach other players. Try another connection.	连不上其他玩家，请换个连接方式。
+1/1		How much a civilian takes before it's knocked out.	平民被击倒前能承受的伤害。
+1/2		mid-air bump distance between pigeons (m, 0 = off)	鸽子空中相撞距离(m,0=关)
+1/1		ac, aircon, air con, hvac, cooler, unit, condenser	空调,冷气,暖通,冷却器,机组,冷凝器
+1/1		tower, round tower, turret, brick tower, stairwell	塔,圆塔,角楼,砖塔,楼梯间
+1/1		Firecrackers at the start of a life (pickups off)	开局鞭炮数(关拾取)
+1/1		skylight, glass window, roof glass, window, glass	天窗,玻璃窗,屋顶玻璃,窗,玻璃
+1/1		Fog that hangs in the air and catches the light.	悬浮在空中并捕捉光线的雾。
+1/1		How much a pigeon takes before it's knocked out.	鸽子被击倒前能承受的伤害。
+1/1		Flattest angle a grenade on the ground throws at	地面手雷最平抛射角
+1/1		Grenade on the ground throws up and out (height)	地面手雷上抛与抛出(高)
+1/1		bench, seat, sit, chair, park seat, wooden bench	长椅,座椅,坐,椅子,公园椅,木长椅
+1/1		blank wall, brick wall, edge wall, dividing wall	实墙,砖墙,边墙,隔墙
+1/1		vent, steam vent, nyc vent, duct, exhaust, steam	排气口,蒸汽口,排气管,风道,蒸汽
+1/2		steering in the air moves the landing up to (m)	空中转向可前移落点(m)
+1/1		post, pole, cable post, utility pole, wire pole	柱,杆,线杆,电线杆,缆杆
+1/1		concrete wall, hut wall, bunker wall, partition	混凝土墙,小屋墙,掩体墙,隔墙
+1/1		Can't reach other players. Starting with bots.	连不上其他玩家，改用机器人。
+1/1		flower box, plant box, pot, garden box, plants	花箱,种植箱,花盆,花槽,植物
+1/1		chimney, brick chimney, outside chimney, stack	烟囱,砖烟囱,外烟囱,烟道
+1/1		How often the map is repaired between rounds.	回合之间地图被修复的频率。
+1/1		Grenades at the start of a life (pickups off)	开局手雷数(关拾取)
+1/2		take-off push-off speed (per mille of cruise)	起飞蹬离速度(巡航千分比)
+1/1		pitched roof, gable, slanted roof, roof slope	斜屋顶,山墙,斜屋面,屋面坡
+1/1		hatch, trapdoor, roof door, access hatch, lid	舱口,活板门,屋顶门,检修口,盖
+1/1		house, structure, room, box building, shelter	房屋,建筑,房间,盒楼,棚屋
+1/1		A decoy looks like an agent with his gun out	诱饵形似持枪特工
+1/1		Weapon thickness as a target (0 = never hit)	武器受击厚度(0=不中)
+1/1		Knocked-out agents drop their picked-up guns	击晕特工掉落所拾枪支
+1/1		Rockets at the start of a life (pickups off)	开局火箭弹数(关拾取)
+1/1		vehicle, auto, sedan, parked car, automobile	车辆,汽车,轿车,停车,机动车
+1/1		hydrant, water hydrant, street hydrant, plug	消防栓,消火栓,街边消防栓,栓
+1/1		Adjusts picture detail to keep play smooth.	调整画面细节以保持流畅。
+1/1		This map is for an exact number of players.	本地图限定确切的玩家人数。
+1/1		How close danger gets before pigeons react.	危险多近时鸽子才反应。
+1/1		How far fear spreads through the civilians.	恐惧在平民中蔓延的范围。
+1/1		Decoys at the start of a life (pickups off)	开局诱饵数(关拾取)
+1/1		Sticks at the start of a life (pickups off)	开局雷管数(关拾取)
+1/1		Leaf blower push back in the air (per puff)	吹叶机空中推力(每喷)
+1/1		Force: air speed at the nozzle (per second)	推力:喷嘴风速(每秒)
+1/1		Rocket motor push (per second, each second)	火箭马达推力(每秒)
+1/1		Watching yourself go down before the replay	回放前先看自己倒下
+1/1		chimney, edge chimney, brick chimney, stack	烟囱,边烟囱,砖烟囱,烟道
+1/1		3D sound for headphones. Off for speakers.	耳机用3D音效，音箱则关闭。
+1/1		Where items that fall off the map turn up.	掉出地图的物品会出现在哪里。
+1/1		How much far buildings fade into the haze.	远处建筑融入雾气的程度。
+1/1		Mines at the start of a life (pickups off)	开局地雷数(关拾取)
+1/1		How hard a shot tips the shooter on a wire	中弹使线上射手失衡
+1/1		Splashed crumbs that land again (dynamite)	溅落碎屑再落地(炸药)
+1/1		table, office desk, wooden desk, furniture	桌子,办公桌,木桌,家具
+1/1		gutter, rain pipe, drainpipe, drain, spout	檐沟,雨水管,排水管,落水口
+1/1		How fast the camera turns with the mouse.	鼠标转动视角的速度。
+1/1		Smooth or pixelated textures on this map.	本图纹理是平滑还是像素化。
+1/1		There is no place to keep maps on this PC	本机无处存放地图
+1/1		Height a firecracker leaves the wing from	鞭炮离翅高度
+1/1		Double barrel pellet damage left far away	双管弹丸远距伤害留存
+1/1		The winner of a round keeps its inventory	回合胜者保留物品
+1/1		vent pipe, pipe, roof vent, exhaust, duct	通气管,管,屋顶风口,排气,风道
+1/1		box, wooden crate, wood box, cover, cargo	箱子,木箱,木条箱,掩体,货物
+1/1		ladder, fire escape, escape ladder, climb	梯子,逃生梯,爬梯,攀爬
+1/1		tree, big tree, canopy, trunk, giant tree	树,大树,树冠,树干,巨树
+1/1		Size of everything on screen in a match.	对局中屏幕各元素的大小。
+1/1		Size of the Map Maker's panels and text.	造图器面板与文字的大小。
+1/1		The disco comes back later in the match.	迪斯科会在对局后段再来。
+1/1		How much grain every player starts with.	每位玩家开局携带的谷粒量。
+1/1		Ricochet angle (shallower hits skip off)	跳弹角(越平越易跳)
+1/1		Double barrel pattern left when crouched	蹲伏双管散布余量
+1/1		Rocket speed lost to the air each second	火箭每秒空气减速
+1/1		A shot reveals the shooter for the round	开枪者本回合现形
+1/2		hit while down ragdoll force (per mille)	倒地受击布娃娃力(‰)
+1/1		satellite, tv dish, radar, antenna, dish	卫星,锅盖天线,雷达,天线,碟
+1/1		chimney, chimneys, stacks, brick chimney	烟囱,烟筒,烟道,砖烟囱
+1/1		A different shape for each team in TDM.	团队死斗中每队形状不同。
+1/1		The name players see in the lobby list.	大厅列表中玩家看到的名字。
+1/1		Soft shade in corners and under things.	角落与物体下方的柔和阴影。
+1/1		Pigeon starts spread over the whole map	鸽子起点散布全图
+1/1		A round cuts a wire it passes this near	子弹过线此距可断
+1/1		How far the last crack scares the crowd	末响惊散人群距离
+1/1		Double barrel muzzles ahead of the feet	双管枪口前置
+1/1		Crumbs one pellet costs (shell price 0)	每弹丸耗屑(药价0)
+1/1		A taken gun comes back after (0: never)	取走枪械归还秒数(0=不还)
+1/2		neck reaches ahead (per mille of a bob)	颈部前伸(步幅千分比)
+1/1		glass, pane, frame, destructible window	玻璃,窗格,窗框,可拆窗
+1/1		treehouse, tree house, fort, hut, shack	树屋,树上屋,堡垒,小屋,棚
+1/1		Volume of the wind and the city below.	风声与下方城市的声音。
+1/1		Shows the round's last knockout again.	重播本回合最后一次击倒。
+1/1		How long a revealed agent stays shown.	暴露的特工持续显示多久。
+1/1		How close pigeons stand to each other.	鸽子彼此站得多近。
+1/1		Ctrl erase, Shift+drag corners, C mode	Ctrl擦,Shift拖角,C模式
+1/1		Splashed crumbs that land again (mine)	溅落碎屑再落地(雷)
+1/1		Time to get one more firecracker ready	再备一发鞭炮耗时
+1/1		Double barrel pellets hit whole out to	双管弹丸全伤射程
+1/1		Dynamite damage near the knockout zone	炸药击晕区伤害
+1/2		walking bob length, neck then body (m)	步行起伏长,颈后身(m)
+1/1		Fills the whole screen with the game.	让游戏画面占满整个屏幕。
+1/1		What the mouse wheel does in a match.	对局中鼠标滚轮的作用。
+1/1		How bold civilians are around danger.	平民面对危险时的胆量。
+1/1		How often pigeons peck at the ground.	鸽子啄地的频率。
+1/1		How near the plate a foot sets it off	踩板触发距离
+1/1		A kick on the wire can put others off	踢线可震落他人
+1/1		Speed a firecracker loses on a bounce	鞭炮弹跳失速
+1/1		Shells in a double barrel you peck up	啄取双管弹药数
+1/1		Double barrel extra spread in the air	双管空中额外散布
+1/1		Machine gun spread left when crouched	蹲伏机枪散布余量
+1/1		Explosives near a rocket blast go off	火箭爆炸引爆附近炸药
+1/1		Grenade damage near the knockout zone	手雷击晕区伤害
+1/1		Knocking out an AI pigeon reveals you	击晕AI鸽会暴露
+1/1		antenna, tv antenna, tv, aerial, pole	天线,电视天线,电视,杆
+1/1		water tank, tank, tower, wooden tower	水箱,水塔,塔,木塔
+1/1		Right stick to walk round your pigeon	右摇杆环绕鸽子
+1/1		Your microphone goes into clips too.	麦克风也会录入片段。
+1/1		How many civilians are on the roofs.	屋顶上的平民数量。
+1/1		Leaving the map knocks a pigeon out.	离开地图范围即被淘汰。
+1/1		A disco breaks out during the match.	对局中突然开起迪斯科。
+1/1		Pigeons start all over the map again	鸽子重新全域起飞
+1/1		Share of a gun's kick the wire takes	枪后坐传给线的比例
+1/1		Dynamite splashes the crumbs near it	炸药溅散周围碎屑
+1/1		Double barrel extra spread sprinting	双管冲刺额外散布
+1/1		Bots never fire a rocket closer than	机器人近距不射火箭
+1/1		Rocket damage near the knockout zone	火箭击晕区伤害
+1/1		Rocket flies through its shooter for	火箭穿射手飞距
+1/1		Drawing a revolver scares neighbours	拔左轮惊扰邻近者
+1/2		take-off wind-up on the spot (ticks)	原地起飞蓄力(刻)
+1/1		water, pool, lake, puddle, duck pond	水,水池,湖,水洼,鸭池
+1/1		branch, limb, bough, tree limb, wood	树枝,枝,大枝,树枝干,木
+1/1		Early access with the Supporter Pack	支持者包抢先体验
+1/1		Light bouncing off roofs and walls.	屋顶墙面间的光线反射。
+1/1		How easily things on the map break.	地图物体被破坏的难易。
+1/1		what is not ours, and who shared it	非我方内容及分享者
+1/1		Height a decoy leaves the wing from	诱饵离翅高度
+1/1		A grenade flings the crumbs near it	手雷抛开周围碎屑
+1/1		Rounds in a machine gun you peck up	啄取机枪弹数
+1/1		Rocket leaves this far to the right	火箭右偏出膛
+1/1		A handful leaves the wing this wide	一把散开宽度
+1/1		Win by round wins instead of points	以胜场数代替分数取胜
+1/2		mid-air bump knocks out (per mille)	空中相撞击晕(‰)
+1/1		trunk, log, stump, tree trunk, wood	树干,圆木,树桩,原木,木
+1/1		The most frames drawn each second.	每秒最多绘制的帧数。
+1/1		How many players the match is for.	本局游戏的玩家数量。
+1/1		report a problem, shared game data	反馈问题与共享数据
+1/1		Height a mine leaves the wing from	地雷离翅高度
+1/1		A mine splashes the crumbs near it	地雷溅散周围碎屑
+1/1		Speed a shot-away weapon flies off	击飞武器飞离速度
+1/1		How far the motor scares the crowd	马达惊散人群距离
+1/1		Crumbs one machine gun round costs	机枪每发耗屑
+1/1		Guns lying about (0: fits the map)	散落枪数(0=随图)
+1/1		Shotgun pattern left when crouched	蹲伏霰弹散布余量
+1/1		Revolver spread left when crouched	蹲伏左轮散布余量
+1/1		Extra launch angle under the blast	爆下额外抛射角
+1/1		Extra reach for a peck on the move	移动啄击额外距离
+1/1		Volume of menu clicks and alerts.	菜单点击与提示的音量。
+1/1		Hides what your pigeon can't see.	遮住鸽子看不到的地方。
+1/1		How much it takes to snap a wire.	绷断绳索所需的力度。
+1/1		Saved sets of rules for this map.	本地图保存的规则组合。
+1/1		Only you are here, on a real map.	只有你一人，真实地图。
+1/1		How hard a crack kicks the string	响爆踢线力度
+1/1		Double barrel extra spread moving	双管移动额外散布
+1/1		Grain a double barrel shell costs	双管每发耗粮
+1/1		Bazooka spread left when crouched	蹲伏火箭散布余量
+1/1		Gravity the lit rocket shrugs off	点火火箭抗重力
+1/1		Respawn this far from every agent	复活点距人此距
+1/1		Shortest gap between window bread	抛面包最短间隔
+1/1		Crumbs of a handful land apart by	一把碎屑落点间距
+1/1		Bonus for the last agent standing	存活到最后加分
+1/1		Longest pause between aimed steps	瞄准最长间歇
+1/2		crash bounces the pigeon back (m)	撞墙弹回距离(m)
+1/1		clock, station clock, time, watch	钟,车站钟,时间,表
+1/1		Who can see and join your lobby.	谁可见并可加入房间。
+1/1		How lively a firecracker bounces	鞭炮弹跳活力
+1/1		How hard a firecracker is thrown	鞭炮抛出力度
+1/1		Holding fire burns the fuse down	持火会烧短引信
+1/1		Pellets in a double barrel shell	双管每发弹丸数
+1/1		Rockets in a bazooka you peck up	啄取火箭筒弹数
+1/1		Slowest touch that still bounces	仍能弹跳的最慢触速
+1/1		Beak touches down this far ahead	喙触地前伸距离
+1/1		Pecked crumbs go in your hot bar	啄得碎屑入键栏
+1/1		Stops the picture from tearing.	防止画面撕裂。
+1/1		Moving the mouse up looks down.	上移鼠标视点向下。
+1/1		Beams of light through the fog.	穿过雾气的光束。
+1/1		How often pigeons sit on wires.	鸽子停电线的频率。
+1/1		How much pigeons keep together.	鸽子保持聚群的程度。
+1/1		How far in front it is set down	放置前伸距离
+1/1		Lift as a firecracker is thrown	鞭炮抛出抬升
+1/1		Double barrel shove on the roof	双管屋顶推力
+1/1		Shells in a shotgun you peck up	啄取霰弹枪弹药
+1/1		Crumbs one revolver round costs	左轮每发耗屑
+1/1		Extra bazooka spread in the air	火箭空中额外散布
+1/1		Backblast reach behind the tube	尾焰后喷距离
+1/1		Shot agents drop their disguise	中弹特工现形
+1/1		Lone crumbs lie about the roofs	屋顶散屑分布
+1/1		An impact scares pigeons within	撞击惊鸽范围
+1/1		How many rounds the match has.	本场比赛的回合数。
+1/1		What every player starts with.	玩家的初始携带物品。
+1/1		Reach: how far the air carries	射程:气流送达距离
+1/1		What a bullet's push counts as	子弹推力计为
+1/1		Rocket blast knocks out within	火箭击晕范围
+1/1		Fling left at the blast's edge	爆缘抛出残力
+1/1		Blast launch angle at the edge	爆缘抛射角
+1/1		Round ends with one agent left	仅剩一人回合结束
+1/1		Simpler lighting and shadows.	简化光照与阴影。
+1/1		Resolution of the game world.	游戏世界的分辨率。
+1/1		How far startled pigeons fly.	受惊的鸽子飞多远。
+1/1		How hungry the civilians are.	平民有多饥饿。
+1/1		How steeply a ricochet leaves	跳弹出射角度
+1/1		Double barrel kick in the air	双管空中后坐
+1/1		Double barrel pellet headshot	双管弹爆头倍率
+1/1		Double barrel pellet body hit	双管弹身伤倍率
+1/1		Double barrel pattern at 10 m	双管10米散布
+1/1		Bazooka spread standing still	火箭静止散布
+1/1		Rocket top speed (per second)	火箭最高速(每秒)
+1/1		Throws arc out of the thrower	抛出弧线离心
+1/1		Pigeons that come to the lure	引来鸽子数
+1/1		Thrown crumbs lure pigeons in	抛屑引鸽
+1/1		Melee weapons keep you hidden	近战武器不露身
+1/1		Send gameplay and crash data	发送游戏与崩溃数据
+1/1		window, frame rate, HUD size	窗口、帧率、界面
+1/1		one key or mouse button each	每项一键或鼠标键
+1/1		Looking for a match {} · {}	正在寻找对局 {} · {}
+1/1		Lift a shot-away weapon gets	击飞武器抬升
+1/1		Peck speed: time to the blow	啄速:啄击耗时
+1/1		Rocket leaves this far ahead	火箭前伸出膛
+1/1		Extra bazooka spread walking	火箭行走额外散布
+1/1		Rocket blast throws a pigeon	火箭炸飞鸽子
+1/1		Shortest gap between rockets	火箭最短间隔
+1/1		Points for surviving a round	存活过回合得分
+1/1		Points for shooting an agent	射中特工得分
+1/1		A shot scares pigeons within	枪声惊鸽范围
+1/2		hit flinch force (per mille)	受击退缩力(‰)
+2/2		swinging on a grappling hook	荡钩索
+2/2		Pigeons, guns and the world	鸽子、枪声与世界
+1/1		Where your clips are saved.	片段保存的位置。
+1/1		How busy the civilians are.	平民的忙碌程度。
+1/1		How often pigeons squabble.	鸽子争吵的频率。
+4/4		Draw where everybody starts	划定出生点
+1/1		Ctrl erase, Shift+drag size	Ctrl擦,Shift拖大小
+1/1		Mine knocks out cold within	地雷击晕范围
+1/1		Time to lean out or tuck in	侧身收身耗时
+1/1		Pellet damage left far away	弹丸远距伤害留存
+1/1		Grenade spin from the throw	投掷自旋
+1/1		Bots fill the empty seats.	机器人补满空位。
+1/1		Shift+drag corners, C mode	Shift拖角,C模式
+1/1		Holes open onto real rooms	破洞通向真实房间
+1/1		Time until a decoy pops up	诱饵弹出耗时
+1/1		Sets off explosives within	引爆他物范围
+1/1		Double barrel pellet range	双管弹丸射程
+1/1		Guns leaned against a wall	枪靠墙数量
+1/1		Grenade damage at the edge	手雷边缘伤害
+1/1		How fast its roll runs out	滚动衰减速度
+1/1		Shortest step while aiming	瞄准最短步
+1/1		How hard every hit lands.	每次攻击的威力。
+1/1		How far civilians wander.	平民游荡的范围。
+1/1		Peck / peck up / car door	啄/上啄/车门
+1/1		Applied roof to whole map	屋顶已铺全图
+1/1		Most decoys up per pigeon	单鸽诱饵上限
+1/1		How far a mine throws you	地雷击飞距离
+1/1		Most firecrackers carried	鞭炮上限
+1/1		Bots with a double barrel	机器人持双管
+1/1		Peck reach on a lying gun	落枪啄取距离
+1/1		Rocket damage at the edge	火箭边缘伤害
+1/1		Late joiners play at once	后加入者立即参战
+1/1		The old lady throws bread	老太太扔面包
+1/1		Bullet speed (per second)	子弹速度(每秒)
+1/1		Longest step while aiming	瞄准最长步
+1/1		Scoreboard between rounds	回合间计分板
+1/2		min ticks between actions	动作最短间隔刻
+1/1		Enter: select, Esc: quit	Enter选择  Esc退出
+1/1		Connected to Steam as {}	已连接 Steam：{}
+1/1		your name, clip recorder	昵称、片段录制
+1/1		Getting the map ready...	正在准备地图…
+1/1		Your own mines spare you	己方地雷不伤己
+1/1		Double barrel cuts wires	双管断线
+1/1		Pellets are weakest from	弹丸最弱起点
+1/1		Grenade grip on a bounce	手雷弹跳抓地
+1/1		Flight time of a handful	一把飞行时长
+1/1		Lone crumbs grow back in	散屑再生时长
+1/1		Countdown before a round	回合前倒计时
+1/2		flutter max distance (m)	扑腾最大距(m)
+3/3		Steam is not signed in.	Steam 尚未登录。
+2/2		THROWN OFF THE EDGE BY 	扔下边缘者： 
+2/2		Rebuild map every round	每回合重建地图
+1/1		Bots with a leaf blower	机器人持吹叶机
+1/1		How long one puff blows	单次吹气时长
+1/1		Time between two cracks	两次响爆间隔
+1/1		How long one peck takes	单次啄击耗时
+1/1		Bots fire their bazooka	机器人用火箭筒
+1/1		Rocket leaves at height	火箭出膛高度
+1/1		Crumbs one rocket costs	火箭每发耗屑
+1/2		flight max distance (m)	飞行最大距(m)
+2/2		Connecting to Steam...	正在连接 Steam…
+2/2		Winner keeps inventory	胜者保留物品
+6/6		Out-of-bounds knockout	出界淘汰
+1/1		When the disco starts.	迪斯科何时开。
+1/1		How often pigeons coo.	鸽子常咕咕叫。
+3/3		The city round the map	地图周边城市
+1/1		Decoys from one pickup	单次拾取诱饵数
+1/1		Time between two mines	布雷间隔
+1/1		Lift as it is set down	放下时抬升
+1/1		Machine gun cuts wires	机枪断线
+1/1		Speed a ricochet keeps	跳弹保速比
+1/1		Sticks from one pickup	单次拾取雷管数
+1/1		Rocket motor burns for	马达燃烧时长
+1/1		Crumbs lie still below	碎屑静止速度
+1/1		Rounds in the cylinder	转轮弹容量
+1/2		flight ticks per metre	飞行每米刻
+1/1		Volume of everything.	总音量。
+1/1		Smooths jagged edges.	让边缘更平滑。
+1/1		Opening a match · {}	创建对局 · {}
+1/1		In a Quick Play lobby	在快速局大厅中
+3/4		Maps from other hosts	来自其他主机
+1/1		Show where they start	显示起点
+1/1		Nothing older to undo	无更早撤销
+1/1		Mines from one pickup	单次拾取雷数
+1/1		Most grenades carried	手雷上限
+1/1		Time to break it open	开膛装填耗时
+1/1		Blast speed varies by	爆速波动
+1/1		Beak reach on a crumb	啄取碎屑距离
+1/1		Lone crumbs per 10 m2	每10m²散屑数
+1/1		Reload time per round	每发装填时间
+1/1		1v1 slow-motion speed	单挑慢放速度
+1/2		turn in place (deg/s)	原地转向(°/s)
+1/1		YOU FELL INTO A HOLE	你掉进了洞里
+2/2		Map Maker thumbnails	造图器缩略图
+3/4		Grain in the hot bar	快捷栏谷粒
+6/6		Translucent revolver	半透明左轮
+1/1		Volume of the music.	音乐音量。
+1/1		Cracks in one string	单串响数
+1/1		Rounds in a magazine	弹匣容量
+1/1		Machine gun headshot	机枪爆头
+1/1		Machine gun body hit	机枪身伤
+1/2		flutter max drop (m)	扑腾落差(m)
+2/2		swept along by water	被水冲走
+1/1		Jump or Shoot: skip	跳/射击：跳过
+4/5		Floor hole knockout	落洞淘汰
+1/1		The disco's lights.	迪斯科灯光。
+1/1		wireless controller	无线手柄
+1/1		Most decoys carried	诱饵上限
+1/1		Revolver cuts wires	左轮断线
+1/1		Most sticks carried	雷管上限
+1/1		Bazooka recoil kick	火箭后坐
+1/1		Rocket blast radius	火箭爆炸半径
+1/1		Rockets in the tube	筒内火箭数
+1/1		Bounces veer off by	弹跳偏转
+1/1		Air drag on a crumb	碎屑空气阻力
+1/1		Time between throws	抛投间隔
+1/1		Crumbs in a handful	一把碎屑数
+1/2		flight max drop (m)	飞行落差(m)
+1/1		A: select, B: quit	A选择 B退出
+2/2		Dynamic resolution	动态分辨率
+2/2		Mute in background	后台静音
+3/3		Civilian toughness	平民体质
+3/3		Weapon loot tables	武器掉落表
+3/3		Fixed player count	固定人数
+1/1		Search stopped: {}	停止搜索：{}
+1/1		Show pigeon starts	显示鸽起点
+1/1		C mode, Shift snap	C模式Shift吸附
+1/1		Most mines carried	地雷上限
+1/1		Shells in the tube	管内容弹
+1/1		Crowbar hit damage	撬棍伤害
+1/1		Gravity on a crumb	碎屑重力
+1/1		Thrown crumbs last	抛出碎屑留存
+1/1		Time between shots	射速间隔
+1/2		flutter base ticks	扑腾基础刻
+2/2		Steam is offline.	Steam 离线。
+1/1		Cancel Quick Play	取消快速局
+1/1		Rejoin your match	返回对局
+2/2		Mouse sensitivity	鼠标灵敏度
+2/2		Record microphone	录制麦克风
+3/3		Recordings folder	录制文件夹
+3/3		Ambient occlusion	环境光遮蔽
+1/1		The fog's colour.	雾的颜色。
+1/2		Texture filtering	纹理过滤
+1/1		The disco's song.	迪斯科舞曲
+1/1		Jump / roll / fly	跳/翻滚/飞
+1/1		No friends online	无好友在线
+1/1		No recent players	无最近玩家
+1/1		Start with Marker	带标记开局
+1/1		Mine blast radius	爆炸半径
+1/1		Recoil hop height	后坐抬升高
+1/1		Grenade lumpiness	手雷块状度
+1/1		Revolver headshot	左轮爆头
+1/1		Revolver body hit	左轮身伤
+1/1		Short reveal time	揭示时长
+1/1		Bullet kick speed	子弹推力速
+1/1		Round wins needed	需胜回合数
+2/2		Rounds in a match	每场回合数
+1/2		step max drop (m)	单步落差(m)
+2/2		Colorblind teams	色觉辅助
+2/2		Menus and alerts	菜单与提示
+3/3		Civilian courage	平民胆量
+1/1		volumes, 3D ears	音量与音效
+1/1		Left stick right	左摇杆右
+1/1		Watch the reveal	观看揭晓
+1/1		you are revealed	你已暴露
+2/2		pigeon inventory	鸽子背包
+3/3		Hide damage feed	藏伤害栏
+1/1		Right click turn	右键转向
+1/1		Ricochet scatter	跳弹散布
+1/1		Firecracker fuse	鞭炮引信
+1/1		Backblast damage	尾焰伤害
+1/2		flutter apex (m)	扑腾顶点(m)
+2/2		falling out cold	坠落昏迷
+2/2		Global lighting	全局光照
+2/2		Keyboard layout	键盘布局
+2/2		Reveal duration	暴露时长
+1/1		Special effects	特效强度
+4/4		Destructibility	可破坏度
+2/2		Flight distance	惊飞距离
+1/1		Map Maker music	造图器音乐
+1/1		Left stick down	左摇杆下
+1/1		Left stick left	左摇杆左
+1/1		No replays yet.	暂无回放。
+6/6		Golden Aviators	黄金墨镜
+2/2		Knockout height	击晕高度
+2/2		Knockout leeway	击晕容差
+2/2		Place a machine	放置机器
+1/1		Unlocked by map	地图解锁
+1/1		Nothing to redo	无可重做
+1/1		Shift+drag size	Shift拖大小
+1/1		Mine cuts wires	地雷断线
+1/1		Backblast shove	尾焰推力
+1/1		Grenade gravity	手雷重力
+1/1		Pellet headshot	弹丸爆头
+1/1		Pellet body hit	弹丸身伤
+1/2		flight apex (m)	飞行顶点(m)
+1/1		Wheel: zoom   	滚轮缩放  
+2/2		Public Library	公共图库
+2/2		Frame rate cap	帧率上限
+2/2		Map Maker size	造图界面
+2/2		Invert mouse Y	Y轴反转
+3/3		Ghost Spectate	幽灵观战
+1/1		Volumetric fog	体积雾
+3/3		Wire toughness	绳索韧性
+3/3		Starting items	初始物品
+2/2		Personal space	私人空间
+2/2		Switch weapons	切换武器
+1/1		Pigeon actions	鸽子动作
+6/6		Golden Classic	黄金经典
+2/2		Players / Bots	玩家/电脑
+2/2		Knockout width	击晕宽度
+2/2		Knockout depth	击晕深度
+2/2		Parapet height	护墙高度
+3/3		String a cable	架设缆索
+1/1		Map from above	俯瞰图
+1/1		Click to blast	点击引爆
+1/1		Bazooka reload	火箭装填
+1/1		Grenade bounce	手雷弹性
+1/1		Crumbs a throw	单抛碎屑
+1/2		edge inset (m)	内缩(m)
+13/16		Pigeon Agents	鸽子特工
+2/2		 off the edge	 扔下屋顶
+1/1		Dressing Room	更衣室
+2/3		Vertical sync	垂直同步
+2/2		Master volume	主音量
+2/2		Wind and city	风与城市
+2/2		Clip recorder	片段录制
+3/3		KO highlights	击倒回放
+3/3		Anti-aliasing	抗锯齿
+3/3		Weapon spawns	武器刷新
+2/2		Activity pace	活动节奏
+2/2		Wire perching	停驻电线
+2/2		Panic cascade	恐慌连锁
+1/1		Swap shoulder	换肩
+1/1		Left stick up	左摇杆上
+1/1		Dressing room	更衣室
+1/1		What you wear	你的装扮
+1/1		Joining · {}	加入 · {}
+6/6		PLAYER-HOSTED	玩家主机
+3/3		Attach a rope	系上绳索
+3/3		Paint an area	刷区域
+1/1		first one out	首个出局
+1/1		Show password	显示密码
+1/1		Golden Pecker	金啄
+1/1		Free rotation	自由旋转
+3/3		Friendly fire	友伤
+1/1		Can't be used	不可用
+1/1		On the ground	在地面
+1/1		Lean per step	每步倾斜
+1/1		Short reveals	短揭示
+1/2		scratch ticks	抓挠刻
+1/1		you spotted 	你发现了
+1/1		Support code	支持代码
+2/2		credits back	返回制作
+1/1		options back	返回设置
+1/1		HOME NETWORK	家庭网络
+1/1		SPOTTED BY  	发现者: 
+2/2		Low graphics	低画质
+2/2		Render scale	渲染比例
+2/2		Scroll wheel	滚轮
+3/3		Fallen items	坠落物品
+2/2		Rule presets	规则预设
+3/3		Starts after	起始于
+1/1		Throw crumbs	撒面包屑
+1/1		Throw weapon	掷武器
+1/1		Orbit camera	环绕镜头
+1/1		How you look	你的模样
+1/1		riding along	随行
+1/1		Create lobby	创建房间
+8/8		Station hall	车站厅
+8/8		Gravel paths	碎石路
+8/8		Forest vista	林景
+1/1		Crumb bribes	碎屑贿赂
+1/1		Mob flies up	人群飞起
+4/4		Untitled map	未命名图
+1/1		Hide running	隐藏进行
+1/2		friends only	仅好友
+1/1		Skid braking	滑行制动
+1/1		Crumb bounce	碎屑弹性
+1/1		Bullet range	子弹射程
+1/1		Reload start	装填起点
+2/2		SLOW MOTION	慢动作
+1/1		report note	备注    
+1/1		Send report	举报
+3/3		Far dimming	远景雾
+2/2		Fear radius	恐惧圈
+2/2		Camera zoom	变焦
+1/1		Run forward	前进
+1/1		Record clip	录片段
+1/1		Lean / peek	探/窥
+1/1		Mirror view	镜像
+1/1		Beta Tester	测试员
+4/4		NEXT ROUND 	下回合 
+7/7		Grain field	碎屑场
+1/2		invite only	仅邀请
+4/4		Leaf blower	吹叶机
+1/1		Recoil kick	后坐力
+1/1		Peck damage	啄伤
+1/1		Throw range	投程
+1/1		Rebuild map	重建图
+1/2		shake ticks	抖动刻
+2/2		Map default	随图
+2/2		Quick Play	快速局
+1/1		you threw 	你把 
+1/1		ROUND OVER	回合完
+2/2		Fullscreen	全屏
+2/2		Headphones	耳机
+2/2		Lobby name	房间名
+5/5		Fog of war	迷雾区
+2/15		Comes back	再回来
+8/8		Paved walk	铺石道
+2/2		Hide again	再隐藏
+1/1		empty roof	空屋顶
+1/1		Hide empty	藏空房
+3/3		Pigeon Y2K	千禧鸽
+2/2		Outer wall	外墙
+1/1		Ctrl exact	Ctrl精调
+1/1		Ctrl erase	Ctrl擦除
+1/1		Lure reach	诱距
+1/1		Gun height	枪高
+2/2		flying off	飞出
+6/7		borderless	无边框
+6/6		Binoculars	望远镜
+1/2		Map Maker	造图器
+1/1		My region	本区
+2/2		Your name	昵称
+5/5		Civilians	平民
+5/5		Pigeon HP	生命值
+2/2		Squabbles	争吵
+1/1		Run right	右移
+1/1		Eat / use	吃/用
+1/1		Hot bar 1	栏位 1
+1/1		Hot bar 2	栏位 2
+1/1		Hot bar 3	栏位 3
+1/1		Hot bar 4	栏位 4
+1/1		Hot bar 5	栏位 5
+1/1		Hot bar 6	栏位 6
+1/1		Hot bar 7	栏位 7
+1/1		Hot bar 8	栏位 8
+4/4		Moustache	八字胡
+2/2		Host here	建房
+1/1	重定位 1 处	GAME OVER	游戏结束
+1/1		INVENTORY	背包
+3/5		Game Mode	模式
+8/8		Track bed	轨道床
+1/1		Angry mob	怒众
+1/1		Thank you	谢谢
+2/2		Your maps	你的图
+1/1		Hide full	隐藏满
+1/1		Not saved	未保存
+1/1		No ground	无地面
+1/1		Peck stun	啄晕
+2/2		in a jump	跳跃中
+2/2		HUD size	界面
+1/1		Map seed	种子
+1/1		God rays	光柱
+2/2		Appetite	食欲
+2/2		Flocking	群聚
+4/7		Graphics	图像
+1/3		Controls	操作
+1/1		Run back	后退
+1/1		Run left	左移
+3/3		Standard	标准
+2/3		Knockout	击倒
+1/1		WATCHING	观战
+1/1		REVEALED	暴露
+8/8		Open sky	露天
+2/5		out cold	晕倒
+1/1		Left out	排除
+2/2		NEMESIS	宿敌
+2/2		REPLAYS	回放
+1/1		CREDITS	制作
+1/1		OPTIONS	设置
+8/8		 m away	 米外
+3/4		Options	设置
+7/7		Credits	鸣谢
+1/1		Near me	附近
+5/6		My Maps	地图
+5/5		Replays	回放
+3/3		Quality	品质
+2/2		Privacy	隐私
+5/5		Players	玩家
+3/3		Roaming	漫游
+2/2		Pecking	啄食
+2/3		Reports	举报
+0/0	未找到独立出现	Credits	鸣谢
+9/9		Confirm	确认
+3/3		Glasses	眼镜
+1/2	重定位 1 处	Aviator	飞行员
+21/35		Classic	经典
+6/6		Weapons	武器
+2/9		friends	好友
+1/2		hot bar	键栏
+2/4		Big Mad	乱斗
+1/1		left of	左侧
+1/1		Matches	对局
+1/30		Pigeons	鸽子
+5/5		Refresh	刷新
+3/3		REPLAY	回放
+19/21		Create	创建
+5/5		Rounds	回合
+5/6		Damage	伤害
+14/14		Lights	灯光
+2/2		Cooing	咕咕
+1/2		Change	更改
+3/3		Sprint	冲刺
+1/1		Rename	改名
+11/15		Delete	删除
+4/6		Cancel	取消
+4/5		Unseen	隐匿
+1/1		Outfit	套装
+6/8		recent	最近
+1/2		INVITE	邀请
+7/11		Invite	邀请
+9/9		ROUND 	回合
+11/13		scores	比分
+2/2		Status	状态
+17/33		Length	时长
+5/18		Walls	墙
+28/43		Disco	舞
+15/15		Music	曲
+1/1	重定位 1 处	Sound	声音
+1/1		Twirl	转
+17/22		Match	局
+1/1	重定位 1 处	Clips	片段
+3/22	重定位 3 处	Join	加入
+3/7	重定位 3 处	Quit	退出
+3/3		Bots	AI
+1/1		Tint	色
+1/13	重定位 1 处	Game	游戏
+9/117	重定位 9 处	Roof	屋顶
+1/1	重定位 1 处	Hats	帽子
+1/28	重定位 1 处	Draw	拔枪
+4/4		Name	名
+2/5	重定位 2 处	Seen	显露
+2/3	重定位 2 处	Room	房间
+2/2	重定位 2 处	Ping	延迟
+10/13		Host	主
+50/51		None	无
+16/294	重定位 16 处	back	返回
+17/99	重定位 17 处	Back	返回
+1/4	重定位 1 处	Spin	旋转
+1/2	重定位 1 处	Sent	已发送
+1/2	重定位 1 处	Date	日期
+14/21	重定位 14 处	Size	大小
+4/25	重定位 4 处	Play	播放
+17/17		Far	远
+11/15		Hop	跳
+1/1		Yes	是
+6/54	重定位 6 处	Map	地图
+5/34		Pin	钉
+16/74	重定位 16 处	Aim	瞄准

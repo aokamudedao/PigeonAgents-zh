@@ -1,0 +1,159 @@
+﻿# 设置项名称与说明
+Colorblind teams	色觉辅助
+A different shape for each team in TDM.	团队死斗中每队形状不同。
+Fullscreen	全屏
+Fills the whole screen with the game.	让游戏画面占满整个屏幕。
+Vertical sync	垂直同步
+Stops the picture from tearing.	防止画面撕裂。
+Frame rate cap	帧率上限
+The most frames drawn each second.	每秒最多绘制的帧数。
+Low graphics	低画质
+Simpler lighting and shadows.	简化光照与阴影。
+Dynamic resolution	动态分辨率
+Adjusts picture detail to keep play smooth.	调整画面细节以保持流畅。
+Render scale	渲染比例
+Resolution of the game world.	游戏世界的分辨率。
+Global lighting	全局光照
+Light bouncing off roofs and walls.	屋顶墙面间的光线反射。
+Quality	品质
+How fine the bounced light is. Higher costs frames.	反射光的精细度，越高越耗帧。
+HUD size	界面
+Size of everything on screen in a match.	对局中屏幕各元素的大小。
+Map Maker size	造图界面
+Size of the Map Maker's panels and text.	造图器面板与文字的大小。
+Map Maker thumbnails	造图器缩略图
+Size of the picture cards in the Map Maker's drawer.	造图器抽屉中图片卡片的大小。
+Master volume	主音量
+Volume of everything.	总音量。
+Pigeons, guns and the world	鸽子、枪声与世界
+Volume of pigeons, shots and everything in the match.	对局中鸽子、枪声及一切的音量。
+Wind and city	风与城市
+Volume of the wind and the city below.	风声与下方城市的声音。
+Menus and alerts	菜单与提示
+Volume of menu clicks and alerts.	菜单点击与提示的音量。
+Headphones	耳机
+3D sound for headphones. Off for speakers.	耳机用3D音效，音箱则关闭。
+Mute in background	后台静音
+Silences the game while another window is in front.	当其他窗口在前台时静音游戏。
+Mouse sensitivity	鼠标灵敏度
+How fast the camera turns with the mouse.	鼠标转动视角的速度。
+Invert mouse Y	Y轴反转
+Moving the mouse up looks down.	上移鼠标视点向下。
+Scroll wheel	滚轮
+What the mouse wheel does in a match.	对局中鼠标滚轮的作用。
+Keyboard layout	键盘布局
+Your keyboard's layout, so the keys sit where you expect.	你的键盘布局，按键会落在你熟悉的位置。
+Your name	昵称
+The name other players see. Empty uses your Steam name.	别人看到的名字，留空用 Steam 昵称。
+Clip recorder	片段录制
+Saves the last moments of play as a clip on its key.	按快捷键将最近一段游戏存为片段。
+Record microphone	录制麦克风
+Your microphone goes into clips too.	麦克风也会录入片段。
+Recordings folder	录制文件夹
+Where your clips are saved.	片段保存的位置。
+Lobby name	房间名
+The name players see in the lobby list.	大厅列表中玩家看到的名字。
+Privacy	隐私
+Who can see and join your lobby.	谁可见并可加入房间。
+Players	玩家
+How many players the match is for.	本局游戏的玩家数量。
+Bots	AI
+Bots fill the empty seats.	机器人补满空位。
+Map seed	种子
+The number the map is built from. Same number, same map.	生成地图所用的数字，同数即同图。
+Civilians	平民
+How many civilians are on the roofs.	屋顶上的平民数量。
+Rebuild map every round	每回合重建地图
+How often the map is repaired between rounds.	回合之间地图被修复的频率。
+Winner keeps inventory	胜者保留物品
+The round's winner starts the next round with their items.	胜者带着本回合的物品进入下一回合。
+Ghost Spectate	幽灵观战
+Knocked out players watch the rest of the round as a ghost.	被淘汰的玩家化作幽灵观看余下回合。
+KO highlights	击倒回放
+Shows the round's last knockout again.	重播本回合最后一次击倒。
+Fallen items	坠落物品
+Where items that fall off the map turn up.	掉出地图的物品会出现在哪里。
+Rounds	回合
+How many rounds the match has.	本场比赛的回合数。
+Reveal duration	暴露时长
+How long a revealed agent stays shown.	暴露的特工持续显示多久。
+Anti-aliasing	抗锯齿
+Smooths jagged edges.	让边缘更平滑。
+Ambient occlusion	环境光遮蔽
+Soft shade in corners and under things.	角落与物体下方的柔和阴影。
+Volumetric fog	体积雾
+Fog that hangs in the air and catches the light.	悬浮在空中并捕捉光线的雾。
+God rays	光柱
+Beams of light through the fog.	穿过雾气的光束。
+Tint	色
+The fog's colour.	雾的颜色。
+Far dimming	远景雾
+How much far buildings fade into the haze.	远处建筑融入雾气的程度。
+Texture filtering	纹理过滤
+Smooth or pixelated textures on this map.	本图纹理是平滑还是像素化。
+Special effects	特效强度
+How strong the map's effects are. 0 turns them off.	地图特效的强度，0 为关闭。
+Fog of war	迷雾区
+Hides what your pigeon can't see.	遮住鸽子看不到的地方。
+Out-of-bounds knockout	出界淘汰
+Leaving the map knocks a pigeon out.	离开地图范围即被淘汰。
+Floor hole knockout	落洞淘汰
+Falling through a hole in the roof knocks a pigeon out.	从屋顶破洞掉落即被淘汰。
+Destructibility	可破坏度
+How easily things on the map break.	地图物体被破坏的难易。
+Wire toughness	绳索韧性
+How much it takes to snap a wire.	绷断绳索所需的力度。
+Rule presets	规则预设
+Saved sets of rules for this map.	本地图保存的规则组合。
+Pigeon HP	生命值
+How much a pigeon takes before it's knocked out.	鸽子被击倒前能承受的伤害。
+Damage	伤害
+How hard every hit lands.	每次攻击的威力。
+Civilian courage	平民胆量
+How bold civilians are around danger.	平民面对危险时的胆量。
+Civilian toughness	平民体质
+How much a civilian takes before it's knocked out.	平民被击倒前能承受的伤害。
+Disco	舞
+A disco breaks out during the match.	对局中突然开起迪斯科。
+Starts after	起始于
+When the disco starts.	迪斯科何时开。
+Comes back	再回来
+The disco comes back later in the match.	迪斯科会在对局后段再来。
+Lights	灯光
+The disco's lights.	迪斯科灯光。
+Music	曲
+The disco's song.	迪斯科舞曲
+Weapon spawns	武器刷新
+Which weapons can spawn on the map, not what players start with.	地图上会刷新的武器，与开局携带无关。
+Weapon loot tables	武器掉落表
+On: click a weapon spot to tick which weapons it can spawn.	开启时：点击武器点勾选可刷新的武器。
+Starting items	初始物品
+What every player starts with.	玩家的初始携带物品。
+Grain in the hot bar	快捷栏谷粒
+How much grain every player starts with.	每位玩家开局携带的谷粒量。
+Fixed player count	固定人数
+This map is for an exact number of players.	本地图限定确切的玩家人数。
+Activity pace	活动节奏
+How busy the civilians are.	平民的忙碌程度。
+Roaming	漫游
+How far civilians wander.	平民游荡的范围。
+Wire perching	停驻电线
+How often pigeons sit on wires.	鸽子停电线的频率。
+Pecking	啄食
+How often pigeons peck at the ground.	鸽子啄地的频率。
+Fear radius	恐惧圈
+How close danger gets before pigeons react.	危险多近时鸽子才反应。
+Flight distance	惊飞距离
+How far startled pigeons fly.	受惊的鸽子飞多远。
+Panic cascade	恐慌连锁
+How far fear spreads through the civilians.	恐惧在平民中蔓延的范围。
+Appetite	食欲
+How hungry the civilians are.	平民有多饥饿。
+Cooing	咕咕
+How often pigeons coo.	鸽子常咕咕叫。
+Flocking	群聚
+How much pigeons keep together.	鸽子保持聚群的程度。
+Personal space	私人空间
+How close pigeons stand to each other.	鸽子彼此站得多近。
+Squabbles	争吵
+How often pigeons squabble.	鸽子争吵的频率。
