@@ -1,0 +1,71 @@
+﻿# 造图器：标签、提示与规则开关
+Knockout width	击晕宽度
+Knockout depth	击晕深度
+Knockout height	击晕高度
+Knockout leeway	击晕容差
+Parapet height	护墙高度
+Grain field	碎屑场
+Track bed	轨道床
+Station hall	车站厅
+Gravel paths	碎石路
+Paved walk	铺石道
+Open sky	露天
+Forest vista	林景
+Crumb bribes	碎屑贿赂
+Angry mob	怒众
+Mob flies up	人群飞起
+The city round the map	地图周边城市
+Thank you	谢谢
+Place a machine	放置机器
+String a cable	架设缆索
+Attach a rope	系上绳索
+Draw where everybody starts	划定出生点
+Paint an area	刷区域
+Hide again	再隐藏
+Volume of the music.	音乐音量。
+Untitled map	未命名图
+Your maps	你的图
+Maps from other hosts	来自其他主机
+out cold	晕倒
+first one out	首个出局
+empty roof	空屋顶
+Show password	显示密码
+Hide full	隐藏满
+Hide running	隐藏进行
+Hide empty	藏空房
+Unlocked by map	地图解锁
+Golden Pecker	金啄
+Not saved	未保存
+Pigeon Y2K	千禧鸽
+Hide damage feed	藏伤害栏
+Start with Marker	带标记开局
+Show pigeon starts	显示鸽起点
+Show where they start	显示起点
+Map from above	俯瞰图
+Pigeon starts spread over the whole map	鸽子起点散布全图
+Pigeons start all over the map again	鸽子重新全域起飞
+Applied roof to whole map	屋顶已铺全图
+Free rotation	自由旋转
+Outer wall	外墙
+Friendly fire	友伤
+Can't be used	不可用
+No ground	无地面
+Nothing older to undo	无更早撤销
+Nothing to redo	无可重做
+Left out	排除
+On the ground	在地面
+left of	左侧
+Right click turn	右键转向
+Ctrl exact	Ctrl精调
+Ctrl erase	Ctrl擦除
+Ctrl erase, Shift+drag size	Ctrl擦,Shift拖大小
+Ctrl erase, Shift+drag corners, C mode	Ctrl擦,Shift拖角,C模式
+C mode, Shift snap	C模式Shift吸附
+Shift+drag corners, C mode	Shift拖角,C模式
+Shift+drag size	Shift拖大小
+There is no place to keep maps on this PC	本机无处存放地图
+wireless controller	无线手柄
+friends only	仅好友
+invite only	仅邀请
+Click where the cable ends: anywhere, through walls too. Right click or Esc lets go of it. Hold Ctrl to put the end exactly where you point.	点击缆绳终点:任意处,可穿墙。右键或 Esc 松手。按住 Ctrl 把端点定在指向处。
+Click where a cable starts: a pole's top, a corner, a wall, anywhere. Then click where it ends. Hold Ctrl to put an end exactly where you point. Esc puts the tool away.	点击缆绳起点:杆顶、墙角、墙面,任意处。再点终点。按住 Ctrl 把端点定在指向处。Esc 收起工具。

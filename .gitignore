@@ -1,0 +1,4 @@
+*.exe
+*.orig_zh_bak
+__pycache__/
+*.pyc
